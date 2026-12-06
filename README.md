@@ -11,10 +11,10 @@
 
 ### 1. Подключите библиотеку
 
-Добавьте файл `uralpro-helper-js-0.24.js` в ваш HTML:
+Добавьте файл `uralprohelperjs.js` в ваш HTML:
 
 ```html
-<script src="uralpro-helper-js-0.24.js"></script>
+<script src="uralprohelperjs.js"></script>
 ```
 
 ### 2. Создайте экземпляр библиотеки
